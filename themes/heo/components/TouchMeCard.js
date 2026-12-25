@@ -40,7 +40,7 @@ export default function TouchMeCard() {
               className='absolute left-0 top-0 w-full h-full'
               style={{
                 background:
-                  'url(https://cdn.jsdmirror.com/gh/shuichanga/image01/%E6%AC%A2%E8%BF%8E%E5%85%B3%E6%B3%A8%E5%85%AC%E4%BC%97%E5%8F%B7.png) center center no-repeat'
+                  'url(https://cdn.jsdmirror.com/gh/shuichanga/image01/qsczscd.png) center center no-repeat'
               }}></div>
           </SmartLink>
         }
