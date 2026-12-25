@@ -4,13 +4,21 @@ import SmartLink from '@/components/SmartLink'
 import CONFIG from '../config'
 
 /**
- * 交流频道
- * @returns
- */
+* 交流频道
+* @returns
+*/
 export default function TouchMeCard() {
   if (!JSON.parse(siteConfig('HEO_SOCIAL_CARD', null, CONFIG))) {
     return <></>
   }
+
+  const frontBg =
+    siteConfig('HEO_SOCIAL_CARD_FRONT_BG', null, CONFIG) ||
+    'https://img.450329089.xyz/PicGo/20260327161842480.png'
+  const backBg =
+    siteConfig('HEO_SOCIAL_CARD_BACK_BG', null, CONFIG) ||
+    'https://cdn.jsdmirror.com/gh/shuichanga/image01/qsczscd.png'
+
   return (
     <div className={'relative h-28 text-white flex flex-col'}>
       <FlipCard
@@ -26,8 +34,7 @@ export default function TouchMeCard() {
             <div
               className='absolute left-0 top-0 w-full h-full'
               style={{
-                background:
-                  'url(https://img.450329089.xyz/PicGo/20260327161842480.png) center center no-repeat'
+                background: `url("${frontBg}") center center no-repeat`
               }}></div>
           </div>
         }
@@ -39,8 +46,7 @@ export default function TouchMeCard() {
             <div
               className='absolute left-0 top-0 w-full h-full'
               style={{
-                background:
-                  'url(https://cdn.jsdmirror.com/gh/shuichanga/image01/qsczscd.png) center center no-repeat'
+                background: `url("${backBg}") center center no-repeat`
               }}></div>
           </SmartLink>
         }
